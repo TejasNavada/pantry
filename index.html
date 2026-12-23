@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pantry — Recipes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">pantry<span class="dot">.</span> <span class="sub">recipe library</span></div>
+  <div class="stats" id="stats"></div>
+</header>
+<main>
+  <div class="filters">
+    <label class="fld grow">Search recipes
+      <input id="q" type="search" placeholder="name or ingredient…" autocomplete="off">
+    </label>
+    <label class="fld">Sort
+      <select id="sort">
+        <option value="default">default</option>
+        <option value="density">lowest kcal / 100 ml</option>
+        <option value="kcal">fewest kcal per serving</option>
+        <option value="protein">highest protein per kcal</option>
+        <option value="volume">biggest volume</option>
+        <option value="name">name</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="healthy"> healthy only</label>
+    <label class="fld">Cuisine <select id="cuisine"><option value="">All cuisines</option></select></label>
+    <label class="fld">Meal <select id="meal"><option value="">All meals</option></select></label>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>No recipes match.</div>
+</main>
+<div id="modal" class="modal hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
